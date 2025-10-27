@@ -1,0 +1,151 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "page": {
+      "type": "page-template",
+      "disabled": true,
+      "settings": {
+        "section_width": false,
+        "hide_hdft": false,
+        "breadcrumb": false,
+        "bnr": true,
+        "bheight": 300,
+        "bheightipad": 200,
+        "bheightmob": 100,
+        "bnr-wd": 600,
+        "show_collection_name": true,
+        "ftTtl": 42,
+        "ftTtlm": 20,
+        "ttlft": "font2",
+        "ttlwt": "fw-700",
+        "ttlcase": "tt-u",
+        "ftTxt": 15,
+        "ttlclr": "#000000",
+        "clr_bg": "#f5f5f5",
+        "width": 1200,
+        "hide_ttl": false
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "117f2eee-92ed-4918-95d8-4777e9b12d2f": {
+          "type": "faqs",
+          "settings": {
+            "title": "How long does delivery take?",
+            "answer": "<p>All our pieces are <strong>made to order</strong>, ensuring the best craftsmanship. Delivery takes <strong>2-3 weeks</strong> from the date of order confirmation.</p>"
+          }
+        },
+        "d27d402e-9145-4f5e-bc65-86d45d5623f5": {
+          "type": "faqs",
+          "settings": {
+            "title": "Do you offer customizations?",
+            "answer": "<p>Yes! We offer size and color customizations for select designs. For inquiries, feel free to<br/>reach out to us before placing your order</p>"
+          }
+        },
+        "a2786c0f-b40f-49ae-aaa7-0e99e549ab0f": {
+          "type": "faqs",
+          "settings": {
+            "title": "What are the available sizes?",
+            "answer": "<p>Our outfits are available in XS to XL. If you require a custom size, please mention your<br/>measurements at checkout or contact us for assistance.</p>"
+          }
+        },
+        "de13a007-c879-47a9-bc4a-571fc9354b31": {
+          "type": "faqs",
+          "settings": {
+            "title": "What fabrics do you use?",
+            "answer": "<p>We use high-quality fabrics selected for comfort and style, including crease-resistant crepe, cotton blends, and textured linens for our casual collections. Fabric details are mentioned in each product description.</p>"
+          }
+        },
+        "cd8128ae-28fd-48db-95e9-8265759d181a": {
+          "type": "faqs",
+          "settings": {
+            "title": "Do you accept returns or exchanges?",
+            "answer": "<p>Since all our pieces are made to order, we do not offer returns or exchanges. However, if you receive a defective or incorrect item, please contact us within 48 hours of delivery for resolution.</p>"
+          }
+        },
+        "0b283b97-7726-4c4a-a581-2221983d3bb6": {
+          "type": "faqs",
+          "settings": {
+            "title": "How do I take care of my Lira outfits?",
+            "answer": "<p>To ensure the longevity of your outfits, we recommend dry cleaning for delicate fabrics. Please refer to the care instructions provided with each outfit.</p>"
+          }
+        },
+        "654077c6-99a9-4f06-bd69-4b238829a3d8": {
+          "type": "faqs",
+          "settings": {
+            "title": "How do I place an order?",
+            "answer": "<p>Simply browse our collection, select your preferred outfit and size, and proceed to checkout. You will receive a confirmation email once your order is placed</p>"
+          }
+        },
+        "e3a276f6-e230-401b-a299-9f3ea00c3c0a": {
+          "type": "faqs",
+          "settings": {
+            "title": "Can I cancel my order?",
+            "answer": "<p>Orders cannot be cancelled, but we do offer exchange within 24 hours of placement</p>"
+          }
+        },
+        "87f47f42-51aa-4b2e-9b3a-b8a18004ac59": {
+          "type": "faqs",
+          "settings": {
+            "title": "Do you ship internationally?",
+            "answer": "<p>Yes we do! We are delivering to your country - shipping charges are $35 via DHL</p>"
+          }
+        },
+        "faqs_WQBjdp": {
+          "type": "faqs",
+          "settings": {
+            "title": "How can I contact customer support?",
+            "answer": "<p>For any inquiries, feel free to DM us on Instagram or email us at Lirastudioofficial@gmail.com and our team will be happy to assist you!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "117f2eee-92ed-4918-95d8-4777e9b12d2f",
+        "d27d402e-9145-4f5e-bc65-86d45d5623f5",
+        "a2786c0f-b40f-49ae-aaa7-0e99e549ab0f",
+        "de13a007-c879-47a9-bc4a-571fc9354b31",
+        "cd8128ae-28fd-48db-95e9-8265759d181a",
+        "0b283b97-7726-4c4a-a581-2221983d3bb6",
+        "654077c6-99a9-4f06-bd69-4b238829a3d8",
+        "e3a276f6-e230-401b-a299-9f3ea00c3c0a",
+        "87f47f42-51aa-4b2e-9b3a-b8a18004ac59",
+        "faqs_WQBjdp"
+      ],
+      "settings": {
+        "title": "FAQ’s",
+        "subtitle": "",
+        "top-offeset": "small",
+        "hide_mobile": false,
+        "hided": false,
+        "section_cov": false,
+        "sec_bg_clr": "#fafafa",
+        "bgg": "",
+        "pagestyle": "style1",
+        "max-width": 800,
+        "tcl": "#eeeeee",
+        "tbg": "#333333",
+        "tfs": 24,
+        "tfsm": 18,
+        "tff": "ft2",
+        "tfw": "600",
+        "qcl": "#333333",
+        "qfs": 15,
+        "qfsm": 14,
+        "qfw": "500"
+      }
+    }
+  },
+  "order": [
+    "page",
+    "faq"
+  ]
+}
